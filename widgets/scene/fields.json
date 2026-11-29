@@ -1,0 +1,61 @@
+{
+ "campaign": {
+  "type": "text",
+  "label": "Campaign and session",
+  "value": "Session 14 of the Ashfall campaign",
+  "group": "Scene"
+ },
+ "title": {
+  "type": "text",
+  "label": "Session title",
+  "value": "The Sunken Archive",
+  "group": "Scene"
+ },
+ "scene": {
+  "type": "text",
+  "label": "Scene",
+  "value": "Scene 3: the flooded stairwell",
+  "group": "Scene"
+ },
+ "wood": {
+  "type": "dropdown",
+  "label": "Wood",
+  "value": "oak",
+  "options": {
+   "oak": "Oak",
+   "walnut": "Walnut",
+   "ash": "Ash"
+  },
+  "group": "Look"
+ },
+ "amber": {
+  "type": "colorpicker",
+  "label": "Lantern colour",
+  "value": "#F2A93B",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 100,
+  "min": 60,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

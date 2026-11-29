@@ -1,0 +1,82 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Initiative",
+  "group": "Order"
+ },
+ "roundWord": {
+  "type": "text",
+  "label": "Word for a round",
+  "value": "Round",
+  "group": "Order"
+ },
+ "order": {
+  "type": "textfield",
+  "label": "Order (name|initiative|ally or foe, one per line, up to 8)",
+  "value": "Thessaly|19|ally\nGrub the Goblin|17|foe\nBrannoch|14|ally\nMire Hound|12|foe\nPip|9|ally\nWarden Kaz|6|ally",
+  "group": "Order"
+ },
+ "sortOrder": {
+  "type": "checkbox",
+  "label": "Put the highest initiative first",
+  "value": true,
+  "group": "Order"
+ },
+ "next": {
+  "type": "button",
+  "label": "Next turn",
+  "group": "Turns"
+ },
+ "previous": {
+  "type": "button",
+  "label": "Previous turn",
+  "group": "Turns"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Back to round 1",
+  "group": "Turns"
+ },
+ "wood": {
+  "type": "dropdown",
+  "label": "Wood",
+  "value": "oak",
+  "options": {
+   "oak": "Oak",
+   "walnut": "Walnut",
+   "ash": "Ash"
+  },
+  "group": "Look"
+ },
+ "amber": {
+  "type": "colorpicker",
+  "label": "Lantern colour",
+  "value": "#F2A93B",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 100,
+  "min": 60,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

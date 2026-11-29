@@ -1,0 +1,107 @@
+{
+ "command": {
+  "type": "text",
+  "label": "Chat command",
+  "value": "!roll",
+  "group": "Rolling"
+ },
+ "whoCanRoll": {
+  "type": "dropdown",
+  "label": "Who can roll from chat",
+  "value": "everyone",
+  "options": {
+   "everyone": "Everyone",
+   "subs": "Subs, VIPs and mods",
+   "mods": "Mods only"
+  },
+  "group": "Rolling"
+ },
+ "cooldown": {
+  "type": "number",
+  "label": "Seconds between one viewer's rolls",
+  "value": 3,
+  "min": 0,
+  "max": 600,
+  "group": "Rolling"
+ },
+ "tableName": {
+  "type": "text",
+  "label": "Name shown for the table's own rolls",
+  "value": "The table",
+  "group": "Rolling"
+ },
+ "tableDice": {
+  "type": "text",
+  "label": "Dice the table's Roll button throws",
+  "value": "2d6+1",
+  "group": "Rolling"
+ },
+ "diceColour": {
+  "type": "dropdown",
+  "label": "Dice colour",
+  "value": "bone",
+  "options": {
+   "bone": "Bone",
+   "ember": "Ember",
+   "jade": "Jade",
+   "midnight": "Midnight"
+  },
+  "group": "Dice"
+ },
+ "roll": {
+  "type": "button",
+  "label": "Roll the table's dice",
+  "group": "Rolling"
+ },
+ "d20": {
+  "type": "button",
+  "label": "Roll a d20",
+  "group": "Rolling"
+ },
+ "clear": {
+  "type": "button",
+  "label": "Clear the table",
+  "group": "Rolling"
+ },
+ "wood": {
+  "type": "dropdown",
+  "label": "Wood",
+  "value": "oak",
+  "options": {
+   "oak": "Oak",
+   "walnut": "Walnut",
+   "ash": "Ash"
+  },
+  "group": "Look"
+ },
+ "amber": {
+  "type": "colorpicker",
+  "label": "Lantern colour",
+  "value": "#F2A93B",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 100,
+  "min": 60,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

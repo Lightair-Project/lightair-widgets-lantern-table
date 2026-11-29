@@ -1,0 +1,137 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "The party",
+  "group": "Party"
+ },
+ "party": {
+  "type": "textfield",
+  "label": "Party (name|class|current HP|max HP, one per line, up to 4)",
+  "value": "Thessaly|Wizard|21|24\nBrannoch|Fighter|9|40\nPip|Rogue|4|27\nWarden Kaz|Cleric|31|31",
+  "group": "Party"
+ },
+ "amount": {
+  "type": "number",
+  "label": "Hit points per press of a hurt or heal button",
+  "value": 5,
+  "min": 1,
+  "max": 999,
+  "group": "Party"
+ },
+ "steadyText": {
+  "type": "text",
+  "label": "Word when healthy",
+  "value": "Steady",
+  "group": "Party"
+ },
+ "bloodiedText": {
+  "type": "text",
+  "label": "Word when hurt",
+  "value": "Bloodied",
+  "group": "Party"
+ },
+ "nearText": {
+  "type": "text",
+  "label": "Word when nearly down",
+  "value": "Near death",
+  "group": "Party"
+ },
+ "downText": {
+  "type": "text",
+  "label": "Word at zero",
+  "value": "Down",
+  "group": "Party"
+ },
+ "hurt1": {
+  "type": "button",
+  "label": "Hurt member 1 (line 1)",
+  "group": "Hit points"
+ },
+ "heal1": {
+  "type": "button",
+  "label": "Heal member 1 (line 1)",
+  "group": "Hit points"
+ },
+ "hurt2": {
+  "type": "button",
+  "label": "Hurt member 2 (line 2)",
+  "group": "Hit points"
+ },
+ "heal2": {
+  "type": "button",
+  "label": "Heal member 2 (line 2)",
+  "group": "Hit points"
+ },
+ "hurt3": {
+  "type": "button",
+  "label": "Hurt member 3 (line 3)",
+  "group": "Hit points"
+ },
+ "heal3": {
+  "type": "button",
+  "label": "Heal member 3 (line 3)",
+  "group": "Hit points"
+ },
+ "hurt4": {
+  "type": "button",
+  "label": "Hurt member 4 (line 4)",
+  "group": "Hit points"
+ },
+ "heal4": {
+  "type": "button",
+  "label": "Heal member 4 (line 4)",
+  "group": "Hit points"
+ },
+ "rest": {
+  "type": "button",
+  "label": "Long rest: everyone to full",
+  "group": "Hit points"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Back to the typed hit points",
+  "group": "Hit points"
+ },
+ "wood": {
+  "type": "dropdown",
+  "label": "Wood",
+  "value": "oak",
+  "options": {
+   "oak": "Oak",
+   "walnut": "Walnut",
+   "ash": "Ash"
+  },
+  "group": "Look"
+ },
+ "amber": {
+  "type": "colorpicker",
+  "label": "Lantern colour",
+  "value": "#F2A93B",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 100,
+  "min": 60,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

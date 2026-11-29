@@ -1,0 +1,61 @@
+{
+ "id": "io.github.lightair-project.lantern-table",
+ "name": "Lantern Table",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "Dark wood and lantern light for tabletop and RPG nights: a dice roller that answers a chat command and the table's own buttons, initiative order, party health, a scene card, alerts that hang from brass chains, chat, a session log, a goal, a countdown, a ticker and socials.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/recent"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/dice"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/initiative"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/party-health"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/scene"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/goal"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/countdown"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/ticker"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/socials"
+  }
+ ]
+}
